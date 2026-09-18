@@ -2,6 +2,8 @@
 
 基于 GitHub 的私有云盘 — 将本地文件夹同步到你的私有 GitHub 仓库。
 
+**[⬇ 下载 Windows 免安装版](https://github.com/Offblink/MonaDrive/releases/latest)** — 单文件 exe，无需 Python。
+
 ## 功能
 
 - **自动安装依赖** — 启动时检测缺失的 Python 包，自动 pip install

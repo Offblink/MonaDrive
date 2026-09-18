@@ -2,6 +2,8 @@
 
 GitHub-driven private cloud drive — sync local folders to your private GitHub repositories.
 
+**[⬇ Download the portable Windows build](https://github.com/Offblink/MonaDrive/releases/latest)** — single-file exe, no Python required.
+
 ## Features
 
 - **Auto-install dependencies** — detects missing Python packages on startup and pip-installs them
