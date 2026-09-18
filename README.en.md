@@ -39,6 +39,19 @@ python main.py
 
 Dependencies are auto-installed on first launch — no need to `pip install` manually.
 
+### Build a standalone EXE
+
+```bash
+python -m pip install pyinstaller
+python -m PyInstaller MonaDrive.spec
+```
+
+Output: `dist/MonaDrive.exe` (single file, ~46 MB, bundles `loading.gif` / `mona.ico` / `Monocraft.ttf`; no Python install required).
+Git is still needed at runtime: used from PATH when present, otherwise the first launch offers to download Portable Git.
+
+> Onefile mode extracts to a temp directory on every launch, so the first window takes a few seconds.
+> For faster startup, switch to folder mode by moving `a.binaries, a.datas` from `EXE(...)` into a trailing `COLLECT(...)` in `MonaDrive.spec`.
+
 ### Register GitHub OAuth App
 
 1. Go to [GitHub Settings > Developer settings > OAuth Apps](https://github.com/settings/developers)

@@ -39,6 +39,19 @@ python main.py
 
 首次启动会自动检测并安装缺失的依赖，无需手动 `pip install`。
 
+### 打包为 EXE
+
+```bash
+python -m pip install pyinstaller
+python -m PyInstaller MonaDrive.spec
+```
+
+产物：`dist/MonaDrive.exe`（单文件，约 46 MB，内置 `loading.gif` / `mona.ico` / `Monocraft.ttf`，无需安装 Python）。
+运行时仍需 Git：已在 PATH 中则直接使用，否则首次启动会提示下载 Portable Git。
+
+> 单文件模式每次启动都会解压到系统临时目录，首次显示窗口约需数秒。
+> 想换启动更快的文件夹模式，把 `MonaDrive.spec` 里 `EXE(...)` 的 `a.binaries, a.datas` 移入末尾的 `COLLECT(...)` 即可。
+
 ### 注册 GitHub OAuth 应用
 
 1. 前往 [GitHub Settings > Developer settings > OAuth Apps](https://github.com/settings/developers)
